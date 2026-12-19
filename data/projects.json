@@ -75,7 +75,8 @@
       "tracks": [
         {
           "title": "18h",
-          "audio": "/audio/18h.mp3"
+          "audio": "/audio/18h.mp3",
+          "duration": "0:50"
         },
         {
           "title": "como eu vou pra casa?",
