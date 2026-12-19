@@ -74,9 +74,8 @@
     {
       "tracks": [
         {
-          "title": "eu nunca quis fazer vc chorar",
-          "duration": "1:25",
-          "audio": "/audio/eu_nunca_quis_fazer_vc_chorar.mp3"
+          "title": "18h",
+          "audio": "/audio/18h.mp3"
         },
         {
           "title": "como eu vou pra casa?",
@@ -87,6 +86,11 @@
           "title": "são paulo interlúdio",
           "duration": "2:04",
           "audio": "/audio/sao_paulo_interludio.mp3"
+        },
+        {
+          "title": "eu nunca quis fazer vc chorar",
+          "duration": "1:25",
+          "audio": "/audio/eu_nunca_quis_fazer_vc_chorar.mp3"
         },
         {
           "title": "me perdi dnv",
